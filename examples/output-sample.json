@@ -1,0 +1,58 @@
+{
+  "url": "http://info.cern.ch/hypertext/WWW/TheProject.html",
+  "finalUrl": "http://info.cern.ch/hypertext/WWW/TheProject.html",
+  "site": "info.cern.ch",
+  "discoveredVia": "start",
+  "depth": 0,
+  "statusCode": 200,
+  "redirectHops": 0,
+  "responseTimeMs": 133,
+  "score": 72,
+  "grade": "C",
+  "issueCodes": [
+    "BROKEN_INTERNAL_LINK",
+    "META_DESCRIPTION_MISSING",
+    "VIEWPORT_MISSING",
+    "LANG_MISSING",
+    "CANONICAL_MISSING"
+  ],
+  "title": "The World Wide Web project",
+  "titleLength": 26,
+  "h1": "World Wide Web",
+  "h1Count": 1,
+  "wordCount": 169,
+  "canonical": null,
+  "indexable": true,
+  "linksTotal": 23,
+  "internalLinks": 23,
+  "externalLinks": 0,
+  "resourceLinks": 0,
+  "linksChecked": 23,
+  "brokenLinksCount": 1,
+  "brokenLinks": [
+    {
+      "url": "http://info.cern.ch/hypertext/WWW/Administration/Mailing/Overview.html",
+      "type": "link",
+      "internal": true,
+      "status": 404,
+      "reason": "HTTP 404",
+      "anchorText": "Mailing lists",
+      "occurrences": 1,
+      "finalUrl": null
+    }
+  ],
+  "redirectedLinksCount": 0,
+  "unverifiedLinksCount": 0,
+  "skippedLinksCount": 0,
+  "changeStatus": null,
+  "coverageComplete": true,
+  "issues": [
+    {
+      "code": "BROKEN_INTERNAL_LINK",
+      "severity": "high",
+      "area": "links",
+      "message": "1 link to this site is broken.",
+      "count": 1
+    }
+  ]
+}

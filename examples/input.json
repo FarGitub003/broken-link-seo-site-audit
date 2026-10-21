@@ -1,0 +1,4 @@
+{
+  "startUrls": ["https://example.com/"],
+  "maxPagesPerSite": 200
+}
