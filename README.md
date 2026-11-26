@@ -1,6 +1,6 @@
-# SEO Audit & Broken Link Checker – Site Crawler
+# Broken Link Checker & SEO Audit: HTTP Crawl, Track Changes
 
-Crawl a site over HTTP: find broken links, redirect chains and on-page SEO issues. 0-100 score per page and what changed since the last run.
+Crawls a website over plain HTTP (no JavaScript) and returns one record per page: broken, redirecting and unverified links, resources, redirect chains, on-page SEO issues and a 0-100 score. With trackChanges, shows new and fixed broken links and issues since the last run. Input: start URLs.
 
 **▶ Run it on Apify Store: https://apify.com/far003/broken-link-seo-site-audit**
 
@@ -135,7 +135,7 @@ print(items)
 
 ## Pricing
 
-Pay per result — see the current price on the Store page.
+Pay per event, no subscription. The current price, and what is free, is on the [Apify Store page](https://apify.com/far003/broken-link-seo-site-audit).
 
 ## Data source & licence
 
